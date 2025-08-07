@@ -19,8 +19,8 @@ No se requiere un proceso de instalación complejo. Solo necesitas tener Ruby in
 
 1.  **Clona o descarga el repositorio:**
     ```bash
-    git clone https://github.com/tu-usuario/tu-repositorio.git
-    cd tu-repositorio
+    git clone https://github.com/elkanika/Generador-de-Contrase-as
+    cd Generador-de-Contrase-as
     ```
 
 2.  **Asegúrate de tener Ruby:**
